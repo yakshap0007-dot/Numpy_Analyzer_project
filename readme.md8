@@ -1,0 +1,117 @@
+project name :- NumPy Data Analyzer
+
+--> Project Title : NumPy Data Analyzer using Python**
+
+--> Project Description:
+NumPy Data Analyzer is a menu-driven Python application developed using Object-Oriented Programming (OOP) concepts.
+The main purpose of this project is to perform various NumPy array operations in a simple and interactive way.
+The program allows users to create one-dimensional (1D), two-dimensional (2D), and three-dimensional (3D) arrays and perform different
+operations such as indexing, slicing, mathematical calculations, combining arrays, splitting arrays, searching, sorting, filtering, and statistical analysis.
+
+This project is designed for beginners who want to understand NumPy concepts through practical implementation.
+
+--> Objectives:
+
+- To understand the basics of NumPy arrays.
+- To perform different array operations using Python.
+- To implement Object-Oriented Programming concepts.
+- To create a menu-driven application.
+- To perform mathematical and statistical calculations on arrays.
+- To improve programming skills using NumPy.
+
+--> Features :- 
+The project provides the following features:
+
+- Create 1D Array
+- Create 2D Array
+- Create 3D Array
+- Array Indexing
+- Array Slicing
+- Addition of Arrays
+- Subtraction of Arrays
+- Multiplication of Arrays
+- Division of Arrays
+- Combine Two Arrays
+- Split Array into Multiple Parts
+- Search an Element
+- Sort Array
+- Filter Even Numbers
+- Calculate Sum
+- Calculate Mean
+- Calculate Median
+- Calculate Standard Deviation
+- Calculate Variance
+- User-friendly Menu System
+
+--> Technologies Used :-
+
+1. Python 3.x
+2. NumPy Library
+3. Object-Oriented Programming (OOP)
+
+--> OOP Concepts Used :-
+
+The following Object-Oriented Programming concepts are used in this project:
+- Class
+- Object
+- Constructor (`__init__`)
+- Class Method (`@classmethod`)
+- Static Method (`@staticmethod`)
+- Instance Methods
+- Encapsulation
+
+--> Menu Options:-
+
+The application provides the following menu:
+1. Array Creation
+2. Mathematical Operations
+3. Combine / Split Arrays
+4. Search / Sort / Filter
+5. Aggregate & Statistics
+6. Exit
+
+--> Functionalities:-
+
+1. Array Creation
+Users can create:
+- One-Dimensional Array
+- Two-Dimensional Array
+- Three-Dimensional Array
+After creating a 2D array, the program also provides Indexing and Slicing operations.
+
+2. Mathematical Operations
+Users can perform:
+- Addition
+- Subtraction
+- Multiplication
+- Division
+using another NumPy array of the same shape.
+
+3. Combine and Split Arrays
+This module allows users to:
+- Combine two arrays using vertical stacking.
+- Split an array into multiple equal or unequal parts.
+
+4. Search, Sort and Filter
+Users can:
+- Search a specific element.
+- Sort the array.
+- Display only even numbers from the array.
+
+5. Aggregate and Statistical Operations
+The program calculates:
+- Sum
+- Mean
+- Median
+- Standard Deviation
+- Variance
+These functions help users understand statistical analysis using NumPy.
+
+--> Conclusion:-
+NumPy Data Analyzer is a simple and interactive Python application that demonstrates the practical use of 
+NumPy arrays along with Object-Oriented Programming concepts. It allows users to perform various array operations, 
+mathematical calculations, searching, sorting, filtering, and statistical analysis through an easy menu-driven interface. 
+This project helps beginners understand NumPy effectively while improving their Python programming skills.
+
+--> Developed By:-
+== Yaksha Patel == 
